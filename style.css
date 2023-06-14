@@ -1,0 +1,91 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+h2 {
+    text-align: center;
+    padding-top: 25px;
+}
+
+h3 {
+    text-align: center;
+    padding-top: 25px;
+}
+
+.meio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#secao {
+    height: 50vh;
+    background-color: red;
+}
+
+#meioDaSecao {
+    height: 200px;
+    width: 100%;
+    background-color: orange;
+}
+
+#meioDaSecaoCima {
+    height: 50%;
+    width: 100%;
+    background-color: yellow;
+}
+
+#meioDaSecaoBaixo div {
+    display: inline-block;
+}
+
+#meioDaSecaoBaixo {
+    height: 50%;
+    width: 100%;
+    bottom: auto;
+    background-color: yellowgreen;
+}
+
+#meioDaSecaoBaixoEsquerdaParagrafo{
+    padding-left: 33%;
+    height: 50px;
+    width: 300px;
+}
+
+#meioDaSecaoBaixoEsquerda {
+    height: 100%;
+    width: 50%;
+    background-color: burlywood;
+}
+
+#meioDaSecaoBaixoDireita div{
+    margin-top: 25px;
+    display: inline-block;
+}
+
+#meioDaSecaoBaixoDireita {
+    height: 100%;
+    width: 50%;
+    float: right;
+    background-color: teal;
+}
+
+#meioDaSecaoBaixoDireitaHoras {
+    margin-left: 33%;
+    height: 50px;
+    width: 50px;
+    background-color: blueviolet;
+}
+
+#meioDaSecaoBaixoDireitaMinutos {
+    height: 50px;
+    width: 50px;
+    background-color: greenyellow;
+}
+
+#meioDaSecaoBaixoDireitaSegundos {
+    height: 50px;
+    width: 50px;
+    background-color: green;
+}
